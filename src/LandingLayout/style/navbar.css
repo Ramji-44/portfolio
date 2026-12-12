@@ -1,0 +1,108 @@
+.nav-bar{
+    width: 100%;
+    height: 10vh;
+    padding: 0 2rem;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav-lists{
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+}
+.nav-lists li{
+    list-style-type: none;
+}
+.my-name{
+    cursor: default;
+    padding: 0.2em 1em;
+    margin: 0;
+    background-color: var(--yellow);
+    border-radius: var(--radius);
+    border: var(--border) solid var(--ink);
+    box-shadow: var(--offset) var(--offset) 0 var(--ink);
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+.menu-btn, .nav-lists li{
+    margin: 0 0.5em;
+    padding: 0.5em 0.7em;
+    cursor: pointer;
+    border: var(--border) solid var(--ink);
+    box-shadow: var(--offset) var(--offset) 0 var(--ink);
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+.menu-btn:active, .nav-lists li:active{
+    transform: translate(var(--offset), var(--offset));
+    box-shadow: none;
+}
+.nav-lists li:nth-child(1){
+    background-color: var(--paper);
+}
+.nav-lists li:nth-child(2){
+    background-color: var(--green);
+}
+.nav-lists li:nth-child(3){
+    background-color: var(--coral);
+}
+.nav-lists li:nth-child(4){
+    background-color: var(--green);
+}
+.nav-lists li:nth-child(5){
+    background-color: var(--paper);
+}
+.nav-lists li:nth-child(6){
+    background-color: var(--coral);
+}
+.menu-btn{
+    display: none;
+    background-color: var(--green);
+}
+/* responsive */
+@media (max-width: 1025px){
+    .nav-bar{
+        padding: 0 1.2em;
+    }
+    .my-name{
+        padding: 0.2em 0.6em;
+        font-size: 1.2em;
+    }
+    .nav-lists li{
+        margin: 0 0.2em;
+        padding: 0.5em;
+        font-size: 0.8em;
+    }
+}
+
+@media(max-width: 640px){
+    .menu-btn{
+        display: block;
+    }
+    .name-menu-btn{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+    .nav-bar{
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 1.5em 2rem;
+    }
+    .nav-lists{
+        display: none;
+        width: 100%;
+        margin-top: 1.5em;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1em;
+    }
+    .nav-lists.active{
+        display: grid;
+    }
+    .nav-lists.active li{
+        display: block;
+        text-align: center;
+    }
+}

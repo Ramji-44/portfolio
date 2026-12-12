@@ -1,0 +1,34 @@
+/* Main container styles*/
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+  --bg: #fff3d6;
+  --coral: #ff6f59;
+  --green: #43aa8b;
+  --blue: #8ecae6;
+  --yellow: #f9c74f;
+  --ink: #111111;
+  --paper: #fffdf5;
+
+  --border: 3px;        /* border thickness */
+  --offset: 8px;        /* hard shadow distance */
+  --radius: 0px;        /* sharp square corners */
+
+  --font-head: 'Unbounded', sans-serif;
+  --font-body: 'Space Grotesk', system-ui, sans-serif;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    color: var(--ink);
+    font-weight: 500;
+    font-family: var(--font-body);
+    background: radial-gradient(#111 1.2px, transparent 1.3px) 0 0 / 22px 22px, var(--bg);
+}
+
+h1,h2,h3,h4{
+    font-family: var(--font-head);
+}
