@@ -8,8 +8,8 @@ function LandingLayout(){
     return(
         <div className="main-container">
         <header><Navbar/></header>
-        {/* <main><Home/></main>
-        <footer><Footer/></footer> */}
+        <main><Home/></main>
+        {/* <footer><Footer/></footer> */}
         </div>
     )
 }

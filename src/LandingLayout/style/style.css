@@ -12,10 +12,11 @@
   --yellow: #f9c74f;
   --ink: #111111;
   --paper: #fffdf5;
+  --lightYellow: #F2E863;
 
   --border: 3px;        /* border thickness */
   --offset: 8px;        /* hard shadow distance */
-  --radius: 0px;        /* sharp square corners */
+  --radius: 6px;        /* rounded corners */
 
   --font-head: 'Unbounded', sans-serif;
   --font-body: 'Space Grotesk', system-ui, sans-serif;
@@ -26,6 +27,7 @@ body{
     color: var(--ink);
     font-weight: 500;
     font-family: var(--font-body);
+    cursor: default;
     background: radial-gradient(#111 1.2px, transparent 1.3px) 0 0 / 22px 22px, var(--bg);
 }
 

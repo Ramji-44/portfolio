@@ -16,7 +16,6 @@
     list-style-type: none;
 }
 .my-name{
-    cursor: default;
     padding: 0.2em 1em;
     margin: 0;
     background-color: var(--yellow);
@@ -29,6 +28,7 @@
     margin: 0 0.5em;
     padding: 0.5em 0.7em;
     cursor: pointer;
+    border-radius: var(--radius);
     border: var(--border) solid var(--ink);
     box-shadow: var(--offset) var(--offset) 0 var(--ink);
     transition: transform 0.1s, box-shadow 0.1s;
