@@ -1,5 +1,8 @@
 import "../style/home.css"
 import profileImage from "../../assets/ramjiImage.png"
+import {FontAwesomeIcon} from "@fortawesome/react-fontawesome"
+import {faArrowUpRightFromSquare, faArrowDown} from "@fortawesome/free-solid-svg-icons"
+import NavigateButton from "../../common/component/NavigateButton"
 
 function Home(){
     return(
@@ -18,6 +21,12 @@ function Home(){
                         <li>Open to Work</li>
                         <li>Chennai, India</li>
                     </ul>
+                </div>
+
+                <div className="Nav-buttons">
+                    <NavigateButton text="LinkedIn" className="LinkedIn" icon={<FontAwesomeIcon icon={faArrowUpRightFromSquare} />} />
+                    <NavigateButton text="GitHub" className="github" icon={<FontAwesomeIcon icon={faArrowUpRightFromSquare} />} />
+                    <NavigateButton text="View My Work" className="viewWork" icon={<FontAwesomeIcon icon={faArrowDown}/>} />
                 </div>
         </div>
     )

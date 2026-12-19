@@ -45,6 +45,14 @@
     background-color: var(--yellow);
     border: var(--border) solid var(--ink);
 }
+.Nav-buttons{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5em;
+    margin: 1.5em 0;
+    justify-content: center;
+}
 
 @media(max-width: 640px){
     .header-section h1{

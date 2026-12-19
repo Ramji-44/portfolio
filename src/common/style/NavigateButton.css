@@ -1,0 +1,30 @@
+
+.navigate-button{
+    display: inline-flex;
+        flex-shrink: 0;
+    padding: 1em;
+    gap: 0.5em;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 15px;
+}
+.navigate-button{
+    cursor: pointer;
+    border: var(--border) solid var(--ink);
+    border-radius: var(--radius);
+    box-shadow: var(--offset) var(--offset) 0 var(--ink);
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+.navigate-button:active{
+    transform: translate(var(--offset), var(--offset));
+    box-shadow: none;
+}
+.LinkedIn{
+    background-color: var(--green);
+}
+.github{
+    background-color: var(--yellow);
+}
+.viewWork{
+    background-color: var(--coral);
+}
